@@ -32,7 +32,7 @@ I am deeply interested in **Robot Learning and Control**.
 
 ### 🧐 Current Interests
 - Robot Learning and Control
-- Geometric Deep Learning
+- Diffusion Models
 - Optimization on Manifolds
 
 <br/>
