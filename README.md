@@ -2,7 +2,8 @@
 
 # Hi, I'm Seohyeon Chang 👋
 
-I am an undergraduate student at **Korea University**, majoring in **Computer Science and Engineering**<br/>
+I am an undergraduate student at **Korea University**,<br/>
+majoring in **Computer Science and Engineering**<br/>
 with a double major in **Mechanical Engineering**.
 
 I am deeply interested in **Robot Learning and Control**.
