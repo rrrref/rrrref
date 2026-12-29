@@ -2,14 +2,10 @@
 
 # Hi, I'm Seohyeon Chang 👋
 
-I am an undergraduate student at **Korea University**,<br/>
-majoring in **Computer Science and Engineering**<br/>
-with a double major in **Mechanical Engineering**.
+Undergraduate at **Korea University** · Computer Science & Mechanical Engineering
 
-I am deeply interested in **Robot Learning and Control**.
-
-[![Homepage](https://img.shields.io/badge/Homepage-rrrref.github.io-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://rrrref.github.io/)
-[![Korea Univ](https://img.shields.io/badge/Korea%20Univ.-CSE-860038?style=for-the-badge&logo=koreauniversity&logoColor=white)](https://cs.korea.edu/en_cs/index.do)
+[![Homepage](https://img.shields.io/badge/Homepage-rrrref.github.io-222222?style=flat-square)](https://rrrref.github.io/)
+[![Korea Univ](https://img.shields.io/badge/Korea%20Univ.-CSE-860038?style=flat-square)](https://cs.korea.edu/en_cs/index.do)
 
 </div>
 
